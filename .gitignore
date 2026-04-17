@@ -1,0 +1,23 @@
+# 运行时生成的文件
+fav_exporter_config.json
+export_progress.json
+exported_links.txt
+export_log.txt
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
